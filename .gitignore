@@ -1,0 +1,47 @@
+# Flutter/Dart
+.dart_tool/
+.build/
+*.dart_tool/
+/ios/.config/
+/ios/Flutter/App.framework
+/ios/Flutter/Flutter.podfile
+/ios/Flutter/Generated.xcconfig
+/ios/Flutter/app.flx
+/ios/Flutter/app.xcconfig
+/ios/Flutter/app.framework
+/ios/Flutter/Flutter
+/ios/Flutter/Flutter.framework
+/ios/Flutter/Flutter.podspec
+/ios/Flutter/engine/
+/ios/Flutter/plugins/
+/ios/Flutter/GeneratedPluginRegistrant.swift
+/ios/Pods/
+/android/.gradle/
+/android/app/build/
+/android/keystore.properties
+/key.properties
+/local.properties
+
+# Build outputs
+build/
+*.apk
+*.aab
+*.ipa
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# macOS
+.DS_Store
+
+# Environment
+.env
+*.pubspec.dart
+package_config.json
+
+# Analysis references (binary/untrusted - do not commit)
+analysis/

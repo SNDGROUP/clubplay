@@ -1,0 +1,53 @@
+name: club_play
+description: Aplicativo multiplataforma de IPTV — TV ao vivo, filmes e séries.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  # Estado
+  flutter_riverpod: ^2.5.1
+
+  # Navegação
+  go_router: ^13.2.2
+
+  # HTTP e cache
+  dio: ^5.5.0
+  dio_cache_interceptor: ^3.4.0
+
+  # Player de vídeo
+  video_player: ^2.8.2
+  chewie: ^1.8.2
+
+  # Imagens em cache
+  cached_network_image: ^3.3.1
+
+  # Local storage
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  path_provider: ^2.1.3
+
+  # Parser M3U/EPG
+  xml: ^6.4.0
+
+  # Utilitários
+  intl: ^0.18.1
+  uuid: ^4.4.0
+  connectivity_plus: ^6.0.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/icons/
