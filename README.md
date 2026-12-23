@@ -1,4 +1,4 @@
-# Club Play
+# Club Play Music
 
 Aplicativo multiplataforma de IPTV: TV ao vivo, filmes e séries.
 Ultra leve, otimizado para Android, iOS, Android TV e Smart TVs.
