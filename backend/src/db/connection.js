@@ -1,19 +1,21 @@
+require('dotenv').config();
 const { Pool } = require('pg');
 
-const pool = new Pool({
-  host: process.env.DB_HOST || 'localhost',
-  port: process.env.DB_PORT || 5432,
-  user: process.env.DB_USER || 'spotmusic',
-  password: process.env.DB_PASSWORD || 'spotmusic',
-  database: process.env.DB_NAME || 'spotmusic',
-});
+const { DB_HOST, DB_PORT, DB_NAME, DB_USER, DB_PASSWORD } = process.env;
 
-pool.on('connect', () => {
-  console.log('Conectado ao PostgreSQL');
+const pool = new Pool({
+  host: DB_HOST,
+  port: DB_PORT,
+  database: DB_NAME,
+  user: DB_USER,
+  password: DB_PASSWORD,
+  max: 20,
+  idleTimeoutMillis: 30000,
+  connectionTimeoutMillis: 2000,
 });
 
 pool.on('error', (err) => {
-  console.error('Erro inesperado no cliente idle do PostgreSQL', err);
+  console.error('Unexpected error on idle client', err);
   process.exit(-1);
 });
 
